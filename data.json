@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T17:05:39Z",
+  "last_updated": "2026-12-29T19:02:09Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -13,7 +13,7 @@
   },
   "stats": {
     "tools": 11,
-    "videos": 9,
+    "videos": 10,
     "stars": 0,
     "subscribers": 2,
     "views": 177,
@@ -227,7 +227,7 @@
       "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest",
       "repoUrl": "https://github.com/Kroyxcli/CanItRunV2",
       "siteUrl": null,
-      "videoId": null,
+      "videoId": "54yvRtuLvoQ",
       "hasDirectRelease": true,
       "version": "v2.2.0",
       "stars": 0,
@@ -284,6 +284,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "54yvRtuLvoQ",
+      "title": "اعرف اللعبة هتشتغل على جهازك ولا لأ قبل ما تشتريها! (CanItRun v2 مجانًا)",
+      "duration": "NEW",
+      "tag": "CanItRunV2",
+      "published": "2026-12-29T18:00:30+00:00",
+      "description": "تخيل تحوّش وتشتري لعبة بـ 60 دولار وتستنى يومين عشان تتحمّل، وفي الآخر تفتحها تلاقيها بتقطّع أو بتقفل في وشك!",
+      "chapters": [],
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest"
+    },
     {
       "id": "_KPLeM1VzlU",
       "title": "حمّل الكتب والملفات القديمة مجاناً! أداة أرشيف عربي للويندوز",
