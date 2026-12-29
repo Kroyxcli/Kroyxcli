@@ -1,0 +1,40 @@
+name: Auto Sync YouTube & GitHub
+
+on:
+  schedule:
+    # Runs automatically every hour
+    - cron: '0 * * * *'
+  workflow_dispatch: # Allows manual run anytime from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run auto-sync script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/update.py
+
+      - name: Commit updated data.json if changed
+        run: |
+          if [ -n "$(git status --porcelain data.json index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data.json index.html
+            git commit -m "chore: auto-sync channel stats, videos & GitHub tools"
+            git push
+          else
+            echo "No changes detected."
+          fi

@@ -1,0 +1,498 @@
+{
+  "last_updated": "2026-12-29T18:00:00Z",
+  "channel": {
+    "name": "Koryxcli",
+    "arName": "كوريكس سي ال اي",
+    "handle": "@koryxcli",
+    "channelId": "UCDALp9XB6T2PsS-EbofqPNQ",
+    "youtubeUrl": "https://www.youtube.com/@koryxcli",
+    "githubUser": "Kroyxcli",
+    "githubUrl": "https://github.com/Kroyxcli",
+    "discordUrl": "https://discord.gg/qFAWgdYmxA",
+    "tagline": "CLI · AUTOMATION · OPEN SOURCE"
+  },
+  "stats": {
+    "tools": 7,
+    "videos": 9,
+    "stars": 0,
+    "subscribers": 2,
+    "views": 127,
+    "free": "100%"
+  },
+  "tools": [
+    {
+      "id": "swifthud-v2",
+      "name": "SwiftHUD v2",
+      "arName": "تنظيف ويندوز ونقل الألعاب",
+      "category": "system",
+      "badge": "الأكثر شهرة",
+      "badgeColor": "cyan",
+      "icon": "cpu",
+      "description": "حل مشكلة امتلاء القرص C، تنظيف الملفات المؤقتة والكاش، إدارة برامج بدء التشغيل، ونقل الألعاب والمجلدات بضغطة زر مع نافذة عائمة (Overlay) لمتابعة الأداء.",
+      "features": [
+        "تنظيف القرص C والكاش",
+        "نقل الألعاب بدون إعادة تحميل",
+        "واجهة دارك مود + Overlay"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SwiftHUDV2",
+      "siteUrl": "https://kroyxcli.github.io/SwiftHUDV2/",
+      "videoId": "eXIyeT6z91s",
+      "hasDirectRelease": true,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "speechguard",
+      "name": "SpeechGuard",
+      "arName": "حارس الكلام (مونتاج)",
+      "category": "media",
+      "badge": "لصنّاع المحتوى",
+      "badgeColor": "violet",
+      "icon": "audio-lines",
+      "description": "احذف السكتات من الفيديو تلقائيًا في ثوانٍ وحسّن جودة الصوت بدون قطع الكلام. مثالي لصناع محتوى يوتيوب وريلز وتيك توك.",
+      "features": [
+        "حذف تلقائي للسكتات",
+        "أوضاع جاهزة (يوتيوب / بودكاست)",
+        "تحسين وتنظيف الصوت"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SpeechGuard",
+      "siteUrl": "https://kroyxcli.github.io/SpeechGuard/",
+      "videoId": "oyR0HtyJZqI",
+      "hasDirectRelease": true,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "savefetch",
+      "name": "SaveFetch",
+      "arName": "رصيف (تحميل بدون إعلانات)",
+      "category": "media",
+      "badge": "بدون إعلانات",
+      "badgeColor": "emerald",
+      "icon": "download-cloud",
+      "description": "ابحث في مصادر موثوقة عن ملفات الصوت والصور والفيديو وخامات المونتاج، مع عرض حجم الملف والمصدر وتقييم الأمان والتحميل بضغطة واحدة.",
+      "features": [
+        "بحث في مصادر موثوقة",
+        "تقييم أمان وحجم كل ملف",
+        "بدون إعلانات أو روابط وهمية"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SaveFetch",
+      "siteUrl": "https://kroyxcli.github.io/SaveFetch/",
+      "videoId": "W8m5KH0SICo",
+      "hasDirectRelease": true,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "saveguardian",
+      "name": "Save Guardian",
+      "arName": "حامي التخزينات",
+      "category": "gaming",
+      "badge": "للجيمرز",
+      "badgeColor": "amber",
+      "icon": "shield",
+      "description": "نسخ احتياطي واسترجاع لملفات حفظ الألعاب (Save Files) محليًا بضغطة زر مع اكتشاف ذكي للألعاب لحماية تختيماتك من الضياع.",
+      "features": [
+        "اكتشاف ذكي لقائمة ألعابك",
+        "نسخ احتياطي محلي سريع",
+        "استرجاع التختيمة بضغطة زر"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SaveGuardian",
+      "siteUrl": "https://kroyxcli.github.io/SaveGuardian/",
+      "videoId": "aBm2vVUUZnE",
+      "hasDirectRelease": true,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "arabic-archive",
+      "name": "Arabic Archive v2",
+      "arName": "أرشيف عربي للويندوز",
+      "category": "archive",
+      "badge": "أرشيف الإنترنت",
+      "badgeColor": "sky",
+      "icon": "library",
+      "description": "واجهة عربية منظمة لموقع Internet Archive للوصول للكتب والصوتيات والفيديوهات وبرامج EXE ببحث ذكي ومساعد مدمج.",
+      "features": [
+        "واجهة عربية منظمة",
+        "أقسام للكتب والصوتيات والبرامج",
+        "مساعد ذكي للبحث السريع"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/Arabic-Archive",
+      "siteUrl": "https://kroyxcli.github.io/Arabic-Archive/",
+      "videoId": "_KPLeM1VzlU",
+      "hasDirectRelease": true,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "canitrun",
+      "name": "CanItRun",
+      "arName": "هتشتغل ولا لأ؟",
+      "category": "gaming",
+      "badge": "فحص الأجهزة",
+      "badgeColor": "rose",
+      "icon": "gauge",
+      "description": "فحص تلقائي لمواصفات جهازك لتوقع الفريمات وأفضل إعدادات لأي لعبة مع تحديد نقطة الاختناق (Bottleneck) وزر جهّز الجهاز.",
+      "features": [
+        "فحص تلقائي للمواصفات",
+        "بحث أونلاين لأي لعبة على Steam",
+        "كارت مشاركة احترافي للديسكورد"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli",
+      "repoUrl": "https://github.com/Kroyxcli",
+      "siteUrl": null,
+      "videoId": "5EBWlzc0jCM",
+      "hasDirectRelease": false,
+      "stars": 0,
+      "version": null
+    },
+    {
+      "id": "deals-hunter",
+      "name": "صايد الجوايز",
+      "arName": "مراقب العروض والألعاب المجانية",
+      "category": "gaming",
+      "badge": "توفير الألعاب",
+      "badgeColor": "emerald",
+      "icon": "gift",
+      "description": "مساعد شخصي للجيمرز يعمل بالخلفية لصيد الألعاب المجانية على Epic و Steam و GOG ومتابعة الخصومات من أكثر من 10 متاجر مع عدّاد توفير.",
+      "features": [
+        "صيد الألعاب المجانية تلقائياً",
+        "قائمة أمنيات وإشعارات ديسكورد",
+        "عدّاد لحساب قيمة التوفير"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli",
+      "repoUrl": "https://github.com/Kroyxcli",
+      "siteUrl": null,
+      "videoId": "NgnJC9fI_xI",
+      "hasDirectRelease": false,
+      "stars": 0,
+      "version": null
+    }
+  ],
+  "videos": [
+    {
+      "id": "_KPLeM1VzlU",
+      "title": "حمّل الكتب والملفات القديمة مجاناً! أداة أرشيف عربي للويندوز",
+      "duration": "01:21",
+      "tag": "أرشيف عربي v2",
+      "published": "2026-12-27T12:00:00Z",
+      "description": "استعراض أداة أرشيف عربي (Arabic Archive v2) التي تنظم كنوز موقع Internet Archive في واجهة عربية سهلة مع بحث ذكي وقسم للبرامج.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "مشكلة البحث جوه Internet Archive",
+          "s": 0
+        },
+        {
+          "t": "00:15",
+          "name": "التعريف بأداة أرشيف عربي v2",
+          "s": 15
+        },
+        {
+          "t": "00:25",
+          "name": "الفئات والمساعد الذكي للبحث",
+          "s": 25
+        },
+        {
+          "t": "00:43",
+          "name": "تصفح قسم البرامج (EXE)",
+          "s": 43
+        },
+        {
+          "t": "00:57",
+          "name": "التحميل من GitHub و SmartScreen",
+          "s": 57
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest"
+    },
+    {
+      "id": "W8m5KH0SICo",
+      "title": "بطّل تعاني من إعلانات التحميل! أداة رصيف (SaveFetch) المجانية للويندوز",
+      "duration": "01:21",
+      "tag": "SaveFetch",
+      "published": "2026-12-25T12:00:00Z",
+      "description": "أداة رصيف (SaveFetch) للبحث في مصادر موثوقة عن ملفات الصوت والصور والفيديو وخامات المونتاج والتحميل بضغطة واحدة بدون إعلانات.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "مشكلة الإعلانات والروابط الوهمية",
+          "s": 0
+        },
+        {
+          "t": "00:18",
+          "name": "التعريف بأداة رصيف",
+          "s": 18
+        },
+        {
+          "t": "00:26",
+          "name": "اختيار الفئة والبحث عن الملفات",
+          "s": 26
+        },
+        {
+          "t": "00:34",
+          "name": "مصادر موثوقة وتقييم الأمان",
+          "s": 34
+        },
+        {
+          "t": "00:57",
+          "name": "التحميل من GitHub",
+          "s": 57
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest"
+    },
+    {
+      "id": "oyR0HtyJZqI",
+      "title": "احذف السكتات من الفيديو تلقائيًا في 4 ثوانٍ! أداة مجانية للمونتاج (SpeechGuard)",
+      "duration": "01:21",
+      "tag": "SpeechGuard",
+      "published": "2026-12-23T12:00:00Z",
+      "description": "أداة حارس الكلام (SpeechGuard) لتحليل الموجة الصوتية وحذف السكتات تلقائياً في ثوانٍ وتحسين جودة الصوت بدون قطع الكلام.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "أكتر حاجة بتسرق وقتك في المونتاج",
+          "s": 0
+        },
+        {
+          "t": "00:07",
+          "name": "ما هي أداة SpeechGuard؟",
+          "s": 7
+        },
+        {
+          "t": "00:20",
+          "name": "تحليل الموجة الصوتية",
+          "s": 20
+        },
+        {
+          "t": "00:27",
+          "name": "الأوضاع الجاهزة",
+          "s": 27
+        },
+        {
+          "t": "00:43",
+          "name": "النتيجة في 4 ثوانٍ",
+          "s": 43
+        },
+        {
+          "t": "00:55",
+          "name": "التحميل من GitHub",
+          "s": 55
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard/releases/latest"
+    },
+    {
+      "id": "aBm2vVUUZnE",
+      "title": "احمِي تختيمات ألعابك من الضياع! أداة مجانية للنسخ الاحتياطي (Save Guardian)",
+      "duration": "01:44",
+      "tag": "Save Guardian",
+      "published": "2026-12-21T12:00:00Z",
+      "description": "أداة حامي التخزينات (Save Guardian) للنسخ الاحتياطي المحلي واسترجاع ملفات حفظ الألعاب بضغطة زر مع اكتشاف ذكي للألعاب.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "تخيل 100 ساعة لعب تضيع!",
+          "s": 0
+        },
+        {
+          "t": "00:17",
+          "name": "ما هي أداة Save Guardian؟",
+          "s": 17
+        },
+        {
+          "t": "00:38",
+          "name": "الاكتشاف الذكي للألعاب",
+          "s": 38
+        },
+        {
+          "t": "00:51",
+          "name": "ضبط مسار النسخ الاحتياطي",
+          "s": 51
+        },
+        {
+          "t": "01:03",
+          "name": "النسخ الاحتياطي والاسترجاع",
+          "s": 63
+        },
+        {
+          "t": "01:13",
+          "name": "التحميل من GitHub",
+          "s": 73
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest"
+    },
+    {
+      "id": "eXIyeT6z91s",
+      "title": "حل مشكلة امتلاء القرص C وتنظيف ويندوز بأداة مجانية مفتوحة المصدر",
+      "duration": "04:06",
+      "tag": "SwiftHUD v2",
+      "published": "2026-12-18T12:00:00Z",
+      "description": "استعراض كامل لأداة SwiftHUD v2 لتنظيف القرص C، التحكم في برامج بدء التشغيل، ونقل الألعاب والمجلدات من C لأي قرص تاني مع نافذة عائمة للأداء.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "الواجهة وتنظيف القرص C",
+          "s": 0
+        },
+        {
+          "t": "01:22",
+          "name": "إدارة برامج بدء التشغيل",
+          "s": 82
+        },
+        {
+          "t": "01:35",
+          "name": "نقل الألعاب والمجلدات",
+          "s": 95
+        },
+        {
+          "t": "01:55",
+          "name": "أدوات إضافية للنظام والإنترنت",
+          "s": 115
+        },
+        {
+          "t": "02:35",
+          "name": "الإعدادات والنافذة العائمة",
+          "s": 155
+        },
+        {
+          "t": "03:17",
+          "name": "نتيجة نقل الملفات (+4 جيجابايت)",
+          "s": 197
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest"
+    },
+    {
+      "id": "5EBWlzc0jCM",
+      "title": "لا تشتري أي لعبة قبل ما تجرب الأداة دي! | هتشتغل ولا لأ؟ (CanItRun)",
+      "duration": "03:55",
+      "tag": "CanItRun",
+      "published": "2026-12-14T12:00:00Z",
+      "description": "أداة هتشتغل ولا لأ؟ تفحص مواصفات جهازك وتتوقع الفريمات وأفضل إعدادات لأي لعبة مع بحث أونلاين على Steam وزر جهّز الجهاز.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "المقدمة (متضيعش فلوسك!)",
+          "s": 0
+        },
+        {
+          "t": "00:23",
+          "name": "إيه هي أداة CanItRun؟",
+          "s": 23
+        },
+        {
+          "t": "01:00",
+          "name": "تجربة حية وفحص لعبة ثقيلة",
+          "s": 60
+        },
+        {
+          "t": "01:45",
+          "name": "زرار تجهيز الجهاز وكارت المشاركة",
+          "s": 105
+        },
+        {
+          "t": "02:45",
+          "name": "البحث الأونلاين لأي لعبة",
+          "s": 165
+        },
+        {
+          "t": "03:30",
+          "name": "إزاي تحمل البرنامج",
+          "s": 210
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli"
+    },
+    {
+      "id": "NgnJC9fI_xI",
+      "title": "وفّر فلوسك في الألعاب! أداة تراقب العروض المجانية والخصومات",
+      "duration": "04:45",
+      "tag": "صايد الجوايز",
+      "published": "2026-12-10T12:00:00Z",
+      "description": "الإصدار الأول من أداة صايد الجوايز لمراقبة الألعاب المجانية وأقوى الخصومات من أكثر من 10 متاجر مع فحص الجهاز وقائمة الأمنيات.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "المقدمة (مشكلة كل الجيمرز)",
+          "s": 0
+        },
+        {
+          "t": "00:40",
+          "name": "تقديم أداة صايد الجوايز",
+          "s": 40
+        },
+        {
+          "t": "01:30",
+          "name": "إزاي تعرف إن جهازك يشغل اللعبة؟",
+          "s": 90
+        },
+        {
+          "t": "03:00",
+          "name": "عداد التوفير وكارت المشاركة",
+          "s": 180
+        },
+        {
+          "t": "03:40",
+          "name": "كلمة أخيرة",
+          "s": 220
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli"
+    },
+    {
+      "id": "XsY49ZhFOME",
+      "title": "حظروني عشان عملت البرنامج ده! إطلاق SwiftHUD - أقوى أداة للاعبين",
+      "duration": "06:39",
+      "tag": "SwiftHUD v1",
+      "published": "2026-12-06T12:00:00Z",
+      "description": "قصة حظر حساب GitHub ورجوعه وقت إطلاق برنامج SwiftHUD لنقل الألعاب، تنظيف الكمبيوتر، ومراقبة الحرارة والأداء أثناء اللعب.",
+      "chapters": [
+        {
+          "t": "00:00",
+          "name": "إيه اللي حصل مع جيت هاب؟",
+          "s": 0
+        },
+        {
+          "t": "00:40",
+          "name": "قصة الحظر والمعاناة",
+          "s": 40
+        },
+        {
+          "t": "02:00",
+          "name": "المفاجأة ورجوع الحساب",
+          "s": 120
+        },
+        {
+          "t": "05:45",
+          "name": "استعراض مميزات SwiftHUD",
+          "s": 345
+        },
+        {
+          "t": "06:30",
+          "name": "الخاتمة",
+          "s": 390
+        }
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest"
+    },
+    {
+      "id": "JMVASI6YdCY",
+      "title": "بداية جديدة في عالم البرمجة والأدوات | مرحباً بكم مع كوريكس (koryxcli)",
+      "duration": "01:46",
+      "tag": "تعريفي",
+      "published": "2026-12-01T12:00:00Z",
+      "description": "الفيديو التعريفي للقناة الرسمية لمشاريع كوريكس سي ال اي: كل يوم جمعة أداة برمجية مفتوحة المصدر على GitHub، وكل يوم سبت قعدة رواقان على الديسكورد.",
+      "chapters": [],
+      "downloadUrl": null
+    }
+  ]
+}
