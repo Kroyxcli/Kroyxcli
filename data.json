@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:00:00Z",
+  "last_updated": "2026-12-29T17:05:39Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -12,11 +12,11 @@
     "tagline": "CLI · AUTOMATION · OPEN SOURCE"
   },
   "stats": {
-    "tools": 7,
+    "tools": 11,
     "videos": 9,
     "stars": 0,
     "subscribers": 2,
-    "views": 127,
+    "views": 177,
     "free": "100%"
   },
   "tools": [
@@ -40,7 +40,9 @@
       "videoId": "eXIyeT6z91s",
       "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v1.3.2",
+      "updated_at": "2026-12-16T11:03:59Z",
+      "language": "Python"
     },
     {
       "id": "speechguard",
@@ -56,13 +58,15 @@
         "أوضاع جاهزة (يوتيوب / بودكاست)",
         "تحسين وتنظيف الصوت"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard/releases/latest",
-      "repoUrl": "https://github.com/Kroyxcli/SpeechGuard",
+      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard-/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SpeechGuard-",
       "siteUrl": "https://kroyxcli.github.io/SpeechGuard/",
       "videoId": "oyR0HtyJZqI",
       "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v2.2.0",
+      "updated_at": "2026-12-16T23:24:34Z",
+      "language": "Python"
     },
     {
       "id": "savefetch",
@@ -84,7 +88,9 @@
       "videoId": "W8m5KH0SICo",
       "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v1.0.7",
+      "updated_at": "2026-12-13T22:06:18Z",
+      "language": "JavaScript"
     },
     {
       "id": "saveguardian",
@@ -106,7 +112,9 @@
       "videoId": "aBm2vVUUZnE",
       "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v1.1.1",
+      "updated_at": "2026-12-13T10:47:01Z",
+      "language": "Python"
     },
     {
       "id": "arabic-archive",
@@ -128,7 +136,9 @@
       "videoId": "_KPLeM1VzlU",
       "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v2.0.0",
+      "updated_at": "2026-12-14T16:45:59Z",
+      "language": "Python"
     },
     {
       "id": "canitrun",
@@ -144,13 +154,15 @@
         "بحث أونلاين لأي لعبة على Steam",
         "كارت مشاركة احترافي للديسكورد"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli",
-      "repoUrl": "https://github.com/Kroyxcli",
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRun/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/CanItRun",
       "siteUrl": null,
       "videoId": "5EBWlzc0jCM",
-      "hasDirectRelease": false,
+      "hasDirectRelease": true,
       "stars": 0,
-      "version": null
+      "version": "v1.0.0",
+      "updated_at": "2026-11-20T14:03:58Z",
+      "language": "Python"
     },
     {
       "id": "deals-hunter",
@@ -173,6 +185,102 @@
       "hasDirectRelease": false,
       "stars": 0,
       "version": null
+    },
+    {
+      "id": "dealhunterv2",
+      "name": "DealHunterV2",
+      "arName": "مشروع جديد على GitHub",
+      "category": "system",
+      "badge": "v4.0.0",
+      "badgeColor": "cyan",
+      "icon": "box",
+      "description": "أداة برمجية مفتوحة المصدر من تطوير Koryxcli على GitHub.",
+      "features": [
+        "مفتوحة المصدر على GitHub",
+        "مبنية بلغة Python",
+        "تحميل مباشر بدون إعلانات"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/DealHunterV2",
+      "siteUrl": null,
+      "videoId": null,
+      "hasDirectRelease": true,
+      "version": "v4.0.0",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-14T21:15:43Z"
+    },
+    {
+      "id": "canitrunv2",
+      "name": "CanItRunV2",
+      "arName": "مشروع جديد على GitHub",
+      "category": "system",
+      "badge": "v2.2.0",
+      "badgeColor": "cyan",
+      "icon": "box",
+      "description": "أداة برمجية مفتوحة المصدر من تطوير Koryxcli على GitHub.",
+      "features": [
+        "مفتوحة المصدر على GitHub",
+        "مبنية بلغة Python",
+        "تحميل مباشر بدون إعلانات"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/CanItRunV2",
+      "siteUrl": null,
+      "videoId": null,
+      "hasDirectRelease": true,
+      "version": "v2.2.0",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-12-13T17:40:34Z"
+    },
+    {
+      "id": "dealhunter",
+      "name": "DealHunter",
+      "arName": "مشروع جديد على GitHub",
+      "category": "system",
+      "badge": "v10.1.1",
+      "badgeColor": "cyan",
+      "icon": "box",
+      "description": "أداة برمجية مفتوحة المصدر من تطوير Koryxcli على GitHub.",
+      "features": [
+        "مفتوحة المصدر على GitHub",
+        "مبنية بلغة Python",
+        "تحميل مباشر بدون إعلانات"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunter/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/DealHunter",
+      "siteUrl": null,
+      "videoId": null,
+      "hasDirectRelease": true,
+      "version": "v10.1.1",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-27T17:50:31Z"
+    },
+    {
+      "id": "swifthud",
+      "name": "SwiftHUD",
+      "arName": "مشروع جديد على GitHub",
+      "category": "system",
+      "badge": "v1.1.0",
+      "badgeColor": "cyan",
+      "icon": "box",
+      "description": "أداة برمجية مفتوحة المصدر من تطوير Koryxcli على GitHub.",
+      "features": [
+        "مفتوحة المصدر على GitHub",
+        "مبنية بلغة Python",
+        "تحميل مباشر بدون إعلانات"
+      ],
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUD/releases/latest",
+      "repoUrl": "https://github.com/Kroyxcli/SwiftHUD",
+      "siteUrl": null,
+      "videoId": null,
+      "hasDirectRelease": true,
+      "version": "v1.1.0",
+      "stars": 0,
+      "language": "Python",
+      "updated_at": "2026-11-13T22:47:01Z"
     }
   ],
   "videos": [
