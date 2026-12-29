@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T19:02:09Z",
+  "last_updated": "2026-12-29T19:09:52Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -34,7 +34,7 @@
         "نقل الألعاب بدون إعادة تحميل",
         "واجهة دارك مود + Overlay"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest/download/SwiftHUD.exe",
       "repoUrl": "https://github.com/Kroyxcli/SwiftHUDV2",
       "siteUrl": "https://kroyxcli.github.io/SwiftHUDV2/",
       "videoId": "eXIyeT6z91s",
@@ -58,7 +58,7 @@
         "أوضاع جاهزة (يوتيوب / بودكاست)",
         "تحسين وتنظيف الصوت"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard-/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/SpeechGuard-/releases/latest/download/SpeechGuard.exe",
       "repoUrl": "https://github.com/Kroyxcli/SpeechGuard-",
       "siteUrl": "https://kroyxcli.github.io/SpeechGuard/",
       "videoId": "oyR0HtyJZqI",
@@ -82,7 +82,7 @@
         "تقييم أمان وحجم كل ملف",
         "بدون إعلانات أو روابط وهمية"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest/download/SaveFetch-Setup.exe",
       "repoUrl": "https://github.com/Kroyxcli/SaveFetch",
       "siteUrl": "https://kroyxcli.github.io/SaveFetch/",
       "videoId": "W8m5KH0SICo",
@@ -106,7 +106,7 @@
         "نسخ احتياطي محلي سريع",
         "استرجاع التختيمة بضغطة زر"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest/download/SaveGuardian.exe",
       "repoUrl": "https://github.com/Kroyxcli/SaveGuardian",
       "siteUrl": "https://kroyxcli.github.io/SaveGuardian/",
       "videoId": "aBm2vVUUZnE",
@@ -130,7 +130,7 @@
         "أقسام للكتب والصوتيات والبرامج",
         "مساعد ذكي للبحث السريع"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest/download/ArabicArchive.exe",
       "repoUrl": "https://github.com/Kroyxcli/Arabic-Archive",
       "siteUrl": "https://kroyxcli.github.io/Arabic-Archive/",
       "videoId": "_KPLeM1VzlU",
@@ -154,7 +154,7 @@
         "بحث أونلاين لأي لعبة على Steam",
         "كارت مشاركة احترافي للديسكورد"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/CanItRun/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRun/releases/latest/download/CanItRun.exe",
       "repoUrl": "https://github.com/Kroyxcli/CanItRun",
       "siteUrl": null,
       "videoId": "5EBWlzc0jCM",
@@ -200,7 +200,7 @@
         "مبنية بلغة Python",
         "تحميل مباشر بدون إعلانات"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest/download/DealHunter.exe",
       "repoUrl": "https://github.com/Kroyxcli/DealHunterV2",
       "siteUrl": null,
       "videoId": null,
@@ -224,7 +224,7 @@
         "مبنية بلغة Python",
         "تحميل مباشر بدون إعلانات"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest/download/CanItRun.zip",
       "repoUrl": "https://github.com/Kroyxcli/CanItRunV2",
       "siteUrl": null,
       "videoId": "54yvRtuLvoQ",
@@ -248,7 +248,7 @@
         "مبنية بلغة Python",
         "تحميل مباشر بدون إعلانات"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/DealHunter/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunter/releases/latest/download/DealHunter.exe",
       "repoUrl": "https://github.com/Kroyxcli/DealHunter",
       "siteUrl": null,
       "videoId": null,
@@ -272,7 +272,7 @@
         "مبنية بلغة Python",
         "تحميل مباشر بدون إعلانات"
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUD/releases/latest",
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUD/releases/latest/download/SwiftHUD.exe",
       "repoUrl": "https://github.com/Kroyxcli/SwiftHUD",
       "siteUrl": null,
       "videoId": null,
@@ -292,7 +292,7 @@
       "published": "2026-12-29T18:00:30+00:00",
       "description": "تخيل تحوّش وتشتري لعبة بـ 60 دولار وتستنى يومين عشان تتحمّل، وفي الآخر تفتحها تلاقيها بتقطّع أو بتقفل في وشك!",
       "chapters": [],
-      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/CanItRunV2/releases/latest/download/CanItRun.zip"
     },
     {
       "id": "_KPLeM1VzlU",
@@ -328,7 +328,7 @@
           "s": 57
         }
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/Arabic-Archive/releases/latest/download/ArabicArchive.exe"
     },
     {
       "id": "W8m5KH0SICo",
@@ -364,7 +364,7 @@
           "s": 57
         }
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/SaveFetch/releases/latest/download/SaveFetch-Setup.exe"
     },
     {
       "id": "oyR0HtyJZqI",
@@ -446,7 +446,7 @@
           "s": 73
         }
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/SaveGuardian/releases/latest/download/SaveGuardian.exe"
     },
     {
       "id": "eXIyeT6z91s",
@@ -487,7 +487,7 @@
           "s": 197
         }
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest/download/SwiftHUD.exe"
     },
     {
       "id": "5EBWlzc0jCM",
@@ -600,7 +600,7 @@
           "s": 390
         }
       ],
-      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/SwiftHUDV2/releases/latest/download/SwiftHUD.exe"
     },
     {
       "id": "JMVASI6YdCY",
