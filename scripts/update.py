@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import urllib.request
+from urllib.parse import quote
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
@@ -286,6 +287,36 @@ def embed_fallback(data):
         f.write(html)
 
 
+def add_direct_links(data):
+    """Point download buttons straight at the installer of each latest release."""
+    headers = {"Accept": "application/vnd.github+json"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    cache = {}
+    for item in data.get("tools", []) + data.get("videos", []):
+        url = item.get("downloadUrl") or item.get("repoUrl") or ""
+        m = re.match(r"https://github\.com/([\w.-]+)/([\w.-]+)", url)
+        if not m:
+            continue
+        repo = f"{m[1]}/{m[2]}"
+        if repo not in cache:
+            cache[repo] = None
+            try:
+                raw = fetch_bytes(f"https://api.github.com/repos/{repo}/releases/latest", headers=headers)
+                names = [a["name"] for a in json.loads(raw).get("assets", [])]
+                for ext in (".exe", ".msi", ".zip"):
+                    found = next((n for n in names if n.lower().endswith(ext)), None)
+                    if found:
+                        cache[repo] = f"https://github.com/{repo}/releases/latest/download/{quote(found)}"
+                        break
+            except Exception as e:
+                print(f"[INFO] No release for {repo}: {e}", file=sys.stderr)
+        if cache[repo]:
+            item["downloadUrl"] = cache[repo]
+
+
 def main():
     data = load_existing()
     existing_videos = {v["id"]: v for v in data.get("videos", [])}
@@ -388,6 +419,8 @@ def main():
 
     subscribers = yt_stats["subscribers"] if yt_stats and yt_stats.get("subscribers") is not None else prev_stats.get("subscribers")
     views = yt_stats["views"] if yt_stats and yt_stats.get("views") is not None else prev_stats.get("views")
+
+    add_direct_links(data)
 
     before = json.dumps({k: v for k, v in load_existing().items() if k != "last_updated"}, sort_keys=True)
     data["last_updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
