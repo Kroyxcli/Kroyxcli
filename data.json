@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T15:52:43Z",
+  "last_updated": "2027-01-01T02:19:36Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -13,7 +13,7 @@
   },
   "stats": {
     "tools": 11,
-    "videos": 10,
+    "videos": 11,
     "stars": 0,
     "subscribers": 2,
     "views": 196,
@@ -203,7 +203,7 @@
       "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest/download/DealHunter.exe",
       "repoUrl": "https://github.com/Kroyxcli/DealHunterV2",
       "siteUrl": null,
-      "videoId": null,
+      "videoId": "Cwf4S-yZc1E",
       "hasDirectRelease": true,
       "version": "v4.0.0",
       "stars": 0,
@@ -284,6 +284,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "Cwf4S-yZc1E",
+      "title": "لا تضيّع الألعاب المجانية والخصومات تاني! أداة صياد الفرصة (DealHunter v4 مجانًا)",
+      "duration": "NEW",
+      "tag": "DealHunterV2",
+      "published": "2026-12-31T21:45:21+00:00",
+      "description": "سنة 2026 هتخلص بس محفظتك لسه بخير (بإذن الله) — مسك ختام السلسلة مع DealHunter!",
+      "chapters": [],
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest"
+    },
     {
       "id": "54yvRtuLvoQ",
       "title": "اعرف اللعبة هتشتغل على جهازك ولا لأ قبل ما تشتريها! (CanItRun v2 مجانًا)",
