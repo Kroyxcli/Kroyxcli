@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T10:28:29Z",
+  "last_updated": "2027-01-01T18:39:46Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -13,10 +13,10 @@
   },
   "stats": {
     "tools": 11,
-    "videos": 11,
+    "videos": 12,
     "stars": 0,
     "subscribers": 2,
-    "views": 200,
+    "views": 208,
     "free": "100%"
   },
   "tools": [
@@ -284,6 +284,16 @@
     }
   ],
   "videos": [
+    {
+      "id": "joPGLDwG8XM",
+      "title": "الحمد لله على كل حال | كلمة من القلب في بداية 2027",
+      "duration": "NEW",
+      "tag": "فيديو جديد",
+      "published": "2027-01-01T18:00:35+00:00",
+      "description": "رجاءا  الدعاء لأخي بالرحمة والمغفرة 🤍",
+      "chapters": [],
+      "downloadUrl": null
+    },
     {
       "id": "Cwf4S-yZc1E",
       "title": "لا تضيّع الألعاب المجانية والخصومات تاني! أداة صياد الفرصة (DealHunter v4 مجانًا)",
