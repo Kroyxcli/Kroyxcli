@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:19:36Z",
+  "last_updated": "2027-01-01T10:28:29Z",
   "channel": {
     "name": "Koryxcli",
     "arName": "كوريكس سي ال اي",
@@ -16,7 +16,7 @@
     "videos": 11,
     "stars": 0,
     "subscribers": 2,
-    "views": 196,
+    "views": 200,
     "free": "100%"
   },
   "tools": [
@@ -292,7 +292,7 @@
       "published": "2026-12-31T21:45:21+00:00",
       "description": "سنة 2026 هتخلص بس محفظتك لسه بخير (بإذن الله) — مسك ختام السلسلة مع DealHunter!",
       "chapters": [],
-      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest"
+      "downloadUrl": "https://github.com/Kroyxcli/DealHunterV2/releases/latest/download/DealHunter.exe"
     },
     {
       "id": "54yvRtuLvoQ",
